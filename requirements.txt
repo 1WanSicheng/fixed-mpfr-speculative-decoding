@@ -1,0 +1,8 @@
+datasets >= 2.12.0
+transformers >= 4.38.2, < 5.0
+torch >= 2.0
+ray >= 2.45.0
+jsonnet
+setuptools<66 
+accelerate
+pyarrow>=21.0.0

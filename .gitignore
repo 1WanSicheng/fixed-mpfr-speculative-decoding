@@ -1,0 +1,45 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local models and datasets
+model/
+data/
+data_root/
+datasets/
+
+# Experiment outputs
+outputs/
+logs/
+*.csv
+*.tsv
+*.jsonl
+*.log
+*.out
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.npz
+*.npy
+
+# Secrets
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

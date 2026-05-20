@@ -1,0 +1,17 @@
+{
+  "target_model": "Qwen/Qwen2.5-7B-Instruct",
+  "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "cnn_dailymail",
+  "samples": 20,
+  "lookaheads": [8],
+  "num_drafts": [8],
+  "max_new_tokens": 128,
+  "use_chat_template": true,
+  "private_key": "1234",
+  "process_logits": {
+    "top_k": 50,
+    "top_p": 1.0,
+    "temperature": 1.0
+  }
+}
+
